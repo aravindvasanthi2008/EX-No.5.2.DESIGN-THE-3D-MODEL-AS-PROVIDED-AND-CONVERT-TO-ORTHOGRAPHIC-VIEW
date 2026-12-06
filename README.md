@@ -72,6 +72,7 @@ Step 5: Create the Table Legs
 
 <img width="325" height="376" alt="Screenshot 2026-11-17 124545" src="https://github.com/user-attachments/assets/ba067378-40b1-47a1-a2f6-0cf27243b248" />
 
+
 <img width="255" height="402" alt="Screenshot 2026-11-17 124557" src="https://github.com/user-attachments/assets/94b65010-9ed0-4d50-b2c0-20d7225bb870" />
 
 
